@@ -72,7 +72,3 @@ The MSRS results below are mean ± sample standard deviation across the three pr
 | VIF | Qabf | MI | SF | SCD | PCR | WLC |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | 1.0261 ± 0.0017 | 0.6896 ± 0.0024 | 3.7894 ± 0.0199 | 11.12 ± 0.01 | 1.7407 ± 0.0025 | 0.8121 ± 0.0033 | 0.4077 ± 0.0007 |
-
-## Acknowledgments
-
-The gradient residual dense backbone is adapted from [SeAFusion](https://github.com/Linfeng-Tang/SeAFusion). The upstream MIT license is included in [SeAFusion license](third_party/SeAFusion-LICENSE.txt).
